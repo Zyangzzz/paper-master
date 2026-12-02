@@ -4,7 +4,7 @@ Paper Master 用于把 Zotero 中的论文读书笔记存入 Obsidian。笔记�
 
 ## 工作内容
 
-- 精读单篇论文：核对 Zotero 条目和 PDF，写入包含清晰原文图片、出处链接与实验分析的 Markdown 笔记。
+- 精读单篇论文：核对 Zotero 条目和 PDF，将实验结果章节以外的每张原文图及其解释写入笔记；实验结果图按论证需要选取。
 - 多重分类：只在一个主分类保存完整笔记，其余分类通过 `_关联文献.md` 链接。
 - 分类综述：`_分类综述.md` 仅汇总本目录已有完整笔记的文献；上级综述需要另行指定。
 - 按需同步：收到同步请求后，脚本只读检查已有笔记与 Zotero 分类的差异；确认没有文件冲突后，由当前助手迁移笔记及相关链接。
@@ -26,7 +26,7 @@ skills/paper-master/
 
 需要本地 Zotero、Obsidian 和 Python 3。使用该 skill 的助手须有权限读取 Zotero PDF，并写入指定的 Obsidian vault。审计脚本只使用 Python 标准库。
 
-配图宜使用能按指定分辨率裁切 PDF 的工具，例如 Poppler 的 `pdftoppm`。详见[配图清晰度规范](skills/paper-master/references/figures.md)。
+配图宜使用能按指定分辨率裁切 PDF 的工具，例如 Poppler 的 `pdftoppm`。图号清单、逐图解释和导出要求见[配图规范](skills/paper-master/references/figures.md)。
 
 克隆本仓库后，在 macOS/Linux 将 skill 链接到客户端的技能目录。Codex 用户级目录示例：
 
