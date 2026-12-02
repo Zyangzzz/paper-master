@@ -72,7 +72,7 @@ python3 -m unittest discover -s tests -v
 python3 -m py_compile skills/paper-master/scripts/sync_audit.py
 ```
 
-修改工作流后，请检查相应模板、同步规则和 README，并运行上述测试。问题和改进建议可通过 Issue 提出。
+修改工作流后，请检查相应模板、同步规则和 README，并运行上述测试。提交时在标题中说明具体改动；较大的更新还应在提交正文中列出内容和验证结果。问题和改进建议可通过 Issue 提出。
 
 本仓库的 `skills/paper-master` 是维护源。建议让各客户端的技能目录链接到它，这样本机修改会立即生效；发布更新时再把项目文件推送到 GitHub。完整维护步骤见 [AGENTS.md](AGENTS.md)。
 
