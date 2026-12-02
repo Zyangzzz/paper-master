@@ -1,0 +1,4 @@
+interface:
+  display_name: "paper-master"
+  short_description: "精读 Zotero 论文并维护 Obsidian 分类知识库"
+  default_prompt: "使用 $paper-master 精读 Zotero 论文并更新 Obsidian 笔记与分类汇总。"
